@@ -1,0 +1,9 @@
+{
+  "name": "demo-test-repo",
+  "version": "1.0.0",
+  "description": "Demo app for PR Code Reviewer testing",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  }
+}
